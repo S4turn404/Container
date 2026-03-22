@@ -1,0 +1,14 @@
+body {
+    margin: 10px;
+}
+
+
+.container-fluid {
+    background-color: aqua;
+}
+
+
+.container {
+    color: aquamarine;
+    background-color: blue;
+}
